@@ -1,0 +1,16 @@
+artifact_path: model
+flavors:
+  python_function:
+    data: data
+    env: conda.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.7.3
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 1.13.1+cu117
+mlflow_version: 1.30.0
+model_uuid: 6a9ed892c8924b92aa0e7c0c83e5c2d5
+run_id: 152f810f32e648d8a17f2652c4d8d9d4
+utc_time_created: '2023-03-15 02:52:14.348329'

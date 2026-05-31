@@ -1,0 +1,1 @@
+{'name': 'UNet_time_lens_spike_RN', 'encoding': 'voxel', 'round_encoding': False, 'norm_input': False, 'num_bins': 6, 'base_num_channels': 32, 'kernel_size': 3, 'activations': ['arctanspike', 'arctanspike'], 'mask_output': True, 'num_encoders': 3}

@@ -1,0 +1,15 @@
+artifact_uri: /dccstor/flow/mlruns/43/6772d5be58ba445b880a568b76ae3564/artifacts
+end_time: 1678869197177
+entry_point_name: ''
+experiment_id: '43'
+lifecycle_stage: active
+run_id: 6772d5be58ba445b880a568b76ae3564
+run_name: upbeat-gnat-91
+run_uuid: 6772d5be58ba445b880a568b76ae3564
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1678818031797
+status: 3
+tags: []
+user_id: ysc

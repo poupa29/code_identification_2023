@@ -1,0 +1,31 @@
+data:
+    path: datasets/data/DVS128/
+    mode: events # events
+    window: 4500 # events
+    window_eval: 4500 # events
+
+model:
+    mask_output: True
+
+metrics:
+    name: [FWL, RSAT]  # FWL, RSAT
+    flow_scaling: 128
+
+loader:
+    batch_size: 1
+    resolution: [480, 640] # [128, 128] H x W for DVS 128
+    augment: []
+    gpu: 0
+
+vis:
+    enabled: False
+    px: 900
+    bars: True
+    activity: False
+    store: True
+
+hot_filter:
+    enabled: True
+    max_px: 100
+    min_obvs: 5
+    max_rate: 0.8

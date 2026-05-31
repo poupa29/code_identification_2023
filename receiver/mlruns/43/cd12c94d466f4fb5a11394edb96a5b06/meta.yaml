@@ -1,0 +1,15 @@
+artifact_uri: /dccstor/flow/mlruns/43/cd12c94d466f4fb5a11394edb96a5b06/artifacts
+end_time: 1672142091633
+entry_point_name: ''
+experiment_id: '43'
+lifecycle_stage: active
+run_id: cd12c94d466f4fb5a11394edb96a5b06
+run_name: unleashed-jay-94
+run_uuid: cd12c94d466f4fb5a11394edb96a5b06
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1672003707437
+status: 3
+tags: []
+user_id: ysc

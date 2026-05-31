@@ -1,0 +1,9 @@
+"
+Configuration file
+",480,640,0.005,50,0.02,11,1,25,0.2,24,32,12,16,5000000,region_labelling_accumulation,12,16,40,20.0,1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,../famous_local_files/rosbags/full_scene_square_hd.bag,Mon 20 Feb,40.4632857142857,7,85.7791862487793,targets_tracking_assigning,isInOrientedWindow,3909.975195758961,304
+"
+Configuration file
+",480,640,0.005,50,0.02,11,1,25,0.2,24,32,12,16,5000000,region_labelling_accumulation,12,16,40,20.0,1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,../famous_local_files/rosbags/full_scene_y_increase_highquality.bag,Mon 20 Feb,75.2356,5,6.773851156234741,targets_tracking_assigning,isInOrientedWindow,901.3979496738117,1
+"
+Configuration file
+",480,640,0.005,50,0.02,11,1,25,0.2,24,32,12,16,5000000,region_labelling_accumulation,12,16,40,20.0,1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,../famous_local_files/rosbags/trajectory.bag,Mon 20 Feb,42.11600000000001,6,57.4182984828949,targets_tracking_assigning,isInOrientedWindow,5273.780487804878,212

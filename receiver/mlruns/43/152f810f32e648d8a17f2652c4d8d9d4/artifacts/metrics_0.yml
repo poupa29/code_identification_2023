@@ -1,0 +1,11 @@
+AEE:
+  indoor_flying1_data.h5: '0.7588107581059346'
+  indoor_flying2_data.h5: '1.4119058373189461'
+  indoor_flying3_data.h5: '1.1608531803971596'
+  outdoor_day1_data.h5: '0.4413912882588243'
+AEE_percent:
+  indoor_flying1_data.h5: '0.010190178908072214'
+  indoor_flying2_data.h5: '0.11427417571303419'
+  indoor_flying3_data.h5: '0.0772018233988086'
+  outdoor_day1_data.h5: '0.0019037688955377723'
+real_time_factor: '7.388338105097359'

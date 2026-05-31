@@ -1,0 +1,15 @@
+artifact_uri: /dccstor/flow/mlruns/43/152f810f32e648d8a17f2652c4d8d9d4/artifacts
+end_time: 1678869197149
+entry_point_name: ''
+experiment_id: '43'
+lifecycle_stage: active
+run_id: 152f810f32e648d8a17f2652c4d8d9d4
+run_name: luxuriant-crane-555
+run_uuid: 152f810f32e648d8a17f2652c4d8d9d4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1678818000223
+status: 3
+tags: []
+user_id: ysc

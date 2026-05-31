@@ -1,0 +1,1 @@
+{'learn_leak': True, 'learn_thresh': True, 'hard_reset': True, 'g': 'identity', 'forget_recurrent': False, 'adp_recurrent': False, 'allow_external_input': False, 'one_minus_alpha': False}

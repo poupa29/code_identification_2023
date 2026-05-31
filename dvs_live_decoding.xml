@@ -1,0 +1,180 @@
+<dv version="2.0">
+    <node name="mainloop" path="/mainloop/">
+        <attr key="_guiSupport" type="string">{"lastDeployedHash":"0523b65e0158e9bffc219b6269d8051a9cbf7f72"}</attr>
+        <node name="_visualizer_dvsnoisefilter___events_0fcbf3f78c934e9cb8b6486eca782ba4" path="/mainloop/_visualizer_dvsnoisefilter___events_0fcbf3f78c934e9cb8b6486eca782ba4/">
+            <attr key="_guiSupport" type="string">{"visualizerX":2,"visualizerY":0,"size":12,"minimized":false,"boxX":900.0,"boxY":900.0}</attr>
+            <attr key="_priorityAttributes" type="string">compression,ipAddress,portNumber</attr>
+            <attr key="compression" type="string">NONE</attr>
+            <attr key="ipAddress" type="string">127.0.0.1</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="maxConcurrentConnections" type="int">10</attr>
+            <attr key="maxConnectionsBacklog" type="int">5</attr>
+            <attr key="maxDataBacklog" type="int">5</attr>
+            <attr key="moduleLibrary" type="string">dv_output_net_tcp_server</attr>
+            <attr key="portNumber" type="int">41207</attr>
+            <attr key="running" type="bool">false</attr>
+            <attr key="timeout" type="long">0</attr>
+            <node name="inputs" path="/mainloop/_visualizer_dvsnoisefilter___events_0fcbf3f78c934e9cb8b6486eca782ba4/inputs/">
+                <node name="output0" path="/mainloop/_visualizer_dvsnoisefilter___events_0fcbf3f78c934e9cb8b6486eca782ba4/inputs/output0/">
+                    <attr key="from" type="string">dvsnoisefilter[events]</attr>
+                </node>
+            </node>
+        </node>
+        <node name="davis" path="/mainloop/davis/">
+            <attr key="_guiSupport" type="string">{"boxX":900.0,"boxY":50.0}</attr>
+            <attr key="_priorityAttributes" type="string">biasSensitivity</attr>
+            <attr key="biasSensitivity" type="string">Default</attr>
+            <attr key="busNumber" type="int">0</attr>
+            <attr key="devAddress" type="int">0</attr>
+            <attr key="externalTriggerMode" type="string">Reset Timestamps</attr>
+            <attr key="logLevel" type="string">WARNING</attr>
+            <attr key="moduleLibrary" type="string">dv_dvxplorer</attr>
+            <attr key="running" type="bool">true</attr>
+            <attr key="serialNumber" type="string">DXM00130</attr>
+            <node name="bias" path="/mainloop/davis/bias/">
+                <attr key="BIAS_AMP" type="int">4</attr>
+                <attr key="BIAS_OFF" type="int">9</attr>
+                <attr key="BIAS_ON" type="int">9</attr>
+                <attr key="CURRENT_LEVEL_SF" type="string">x1</attr>
+                <attr key="CURRENT_RANGE_LOG" type="string">5uA</attr>
+                <attr key="CURRENT_RANGE_LOGA" type="string">50uA</attr>
+                <attr key="CURRENT_RANGE_LOGD" type="string">50uA</attr>
+                <attr key="CURRENT_RANGE_SF" type="string">5uA</attr>
+                <attr key="CURRENT_RANGE_nRST" type="string">0.5uA</attr>
+                <attr key="_priorityAttributes" type="string"/>
+            </node>
+            <node name="crop" path="/mainloop/davis/crop/">
+                <attr key="Enable" type="bool">false</attr>
+                <attr key="EndX" type="int">639</attr>
+                <attr key="EndY" type="int">479</attr>
+                <attr key="StartX" type="int">0</attr>
+                <attr key="StartY" type="int">0</attr>
+                <attr key="_priorityAttributes" type="string"/>
+            </node>
+            <node name="externalInput" path="/mainloop/davis/externalInput/">
+                <attr key="DetectFallingEdges" type="bool">false</attr>
+                <attr key="DetectPulseLength" type="int">10</attr>
+                <attr key="DetectPulsePolarity" type="bool">true</attr>
+                <attr key="DetectPulses" type="bool">false</attr>
+                <attr key="DetectRisingEdges" type="bool">false</attr>
+                <attr key="RunDetector" type="bool">false</attr>
+                <attr key="_priorityAttributes" type="string"/>
+            </node>
+            <node name="imu" path="/mainloop/davis/imu/">
+                <attr key="AccelDataRate" type="string">800 Hz</attr>
+                <attr key="AccelFilter" type="string">Normal</attr>
+                <attr key="AccelRange" type="string">±4G</attr>
+                <attr key="GyroDataRate" type="string">800 Hz</attr>
+                <attr key="GyroFilter" type="string">Normal</attr>
+                <attr key="GyroRange" type="string">±500°/s</attr>
+                <attr key="RunAccelerometer" type="bool">true</attr>
+                <attr key="RunGyroscope" type="bool">true</attr>
+                <attr key="RunTemperature" type="bool">true</attr>
+                <attr key="_priorityAttributes" type="string">RunAccelerometer,RunGyroscope</attr>
+            </node>
+            <node name="multiplexer" path="/mainloop/davis/multiplexer/">
+                <attr key="DropDVSOnTransferStall" type="bool">false</attr>
+                <attr key="DropExtInputOnTransferStall" type="bool">true</attr>
+                <attr key="TimestampReset" type="bool">false</attr>
+                <attr key="_priorityAttributes" type="string"/>
+            </node>
+            <node name="readout" path="/mainloop/davis/readout/">
+                <attr key="GlobalHold" type="bool">true</attr>
+                <attr key="GlobalReset" type="bool">false</attr>
+                <attr key="_priorityAttributes" type="string">eFPS</attr>
+                <attr key="eFPS" type="string">5000 (variable)</attr>
+            </node>
+            <node name="subsample" path="/mainloop/davis/subsample/">
+                <attr key="DualBinning" type="bool">false</attr>
+                <attr key="Enable" type="bool">false</attr>
+                <attr key="EventsFlatten" type="bool">false</attr>
+                <attr key="EventsOffOnly" type="bool">false</attr>
+                <attr key="EventsOnOnly" type="bool">false</attr>
+                <attr key="Horizontal" type="string">none</attr>
+                <attr key="Vertical" type="string">none</attr>
+                <attr key="_priorityAttributes" type="string"/>
+            </node>
+            <node name="system" path="/mainloop/davis/system/">
+                <attr key="DataExchangeBufferSize" type="int">64</attr>
+                <attr key="PacketContainerInterval" type="int">10000</attr>
+                <attr key="PacketContainerMaxPacketSize" type="int">0</attr>
+                <attr key="_priorityAttributes" type="string"/>
+            </node>
+            <node name="usb" path="/mainloop/davis/usb/">
+                <attr key="BufferNumber" type="int">8</attr>
+                <attr key="BufferSize" type="int">8192</attr>
+                <attr key="EarlyPacketDelay" type="int">8</attr>
+                <attr key="_priorityAttributes" type="string"/>
+            </node>
+        </node>
+        <node name="dvsnoisefilter" path="/mainloop/dvsnoisefilter/">
+            <attr key="_guiSupport" type="string">{"boxX":850.0,"boxY":450.0}</attr>
+            <attr key="_priorityAttributes" type="string">backgroundActivityEnable,backgroundActivityTime,backgroundActivitySupportMax,backgroundActivitySupportMin,refractoryPeriodEnable,refractoryPeriodTime,cpuTime</attr>
+            <attr key="backgroundActivityCheckPolarity" type="bool">false</attr>
+            <attr key="backgroundActivityEnable" type="bool">true</attr>
+            <attr key="backgroundActivitySupportMax" type="int">8</attr>
+            <attr key="backgroundActivitySupportMin" type="int">1</attr>
+            <attr key="backgroundActivityTime" type="int">2000</attr>
+            <attr key="backgroundActivityTwoLevels" type="bool">false</attr>
+            <attr key="hotPixelCount" type="int">10000</attr>
+            <attr key="hotPixelEnable" type="bool">false</attr>
+            <attr key="hotPixelLearn" type="bool">false</attr>
+            <attr key="hotPixelList" type="string"/>
+            <attr key="hotPixelTime" type="int">1000000</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="moduleLibrary" type="string">dv_dvsnoisefilter</attr>
+            <attr key="refractoryPeriodEnable" type="bool">true</attr>
+            <attr key="refractoryPeriodTime" type="int">1000</attr>
+            <attr key="running" type="bool">true</attr>
+            <node name="inputs" path="/mainloop/dvsnoisefilter/inputs/">
+                <node name="events" path="/mainloop/dvsnoisefilter/inputs/events/">
+                    <attr key="from" type="string">davis[events]</attr>
+                </node>
+            </node>
+        </node>
+        <node name="output_file" path="/mainloop/output_file/">
+            <attr key="_guiSupport" type="string">{"boxX":1600.0,"boxY":750.0}</attr>
+            <attr key="_priorityAttributes" type="string">compression,directory,prefix</attr>
+            <attr key="compression" type="string">LZ4</attr>
+            <attr key="directory" type="string">/home/lecomte/Documents/famous_local_files/Famous2/recordings/indoor/500Hz/3.6mm</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="moduleLibrary" type="string">dv_output_file</attr>
+            <attr key="prefix" type="string">very_low_2m_ir_subsampled</attr>
+            <attr key="running" type="bool">false</attr>
+            <attr key="timeout" type="long">0</attr>
+            <node name="inputs" path="/mainloop/output_file/inputs/">
+                <node name="output0" path="/mainloop/output_file/inputs/output0/">
+                    <attr key="from" type="string">dvsnoisefilter[events]</attr>
+                </node>
+                <node name="output1" path="/mainloop/output_file/inputs/output1/">
+                    <attr key="from" type="string"/>
+                </node>
+                <node name="output2" path="/mainloop/output_file/inputs/output2/">
+                    <attr key="from" type="string"/>
+                </node>
+                <node name="output3" path="/mainloop/output_file/inputs/output3/">
+                    <attr key="from" type="string"/>
+                </node>
+            </node>
+        </node>
+        <node name="output_net_tcp_server" path="/mainloop/output_net_tcp_server/">
+            <attr key="_guiSupport" type="string">{"boxX":300.0,"boxY":800.0}</attr>
+            <attr key="_priorityAttributes" type="string">compression,ipAddress,portNumber</attr>
+            <attr key="compression" type="string">NONE</attr>
+            <attr key="ipAddress" type="string">127.0.0.1</attr>
+            <attr key="logLevel" type="string">INFO</attr>
+            <attr key="maxConcurrentConnections" type="int">10</attr>
+            <attr key="maxConnectionsBacklog" type="int">5</attr>
+            <attr key="maxDataBacklog" type="int">-1</attr>
+            <attr key="moduleLibrary" type="string">dv_output_net_tcp_server</attr>
+            <attr key="portNumber" type="int">7777</attr>
+            <attr key="running" type="bool">true</attr>
+            <attr key="timeout" type="long">0</attr>
+            <node name="inputs" path="/mainloop/output_net_tcp_server/inputs/">
+                <node name="output0" path="/mainloop/output_net_tcp_server/inputs/output0/">
+                    <attr key="from" type="string">dvsnoisefilter[events]</attr>
+                </node>
+            </node>
+        </node>
+    </node>
+</dv>

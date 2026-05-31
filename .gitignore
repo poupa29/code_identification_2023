@@ -1,0 +1,7 @@
+receiver/__pycache__/
+receiver/recordings
+*.aedat4
+*.pyc
+receiver/*.csv
+*.pyc
+.git.old

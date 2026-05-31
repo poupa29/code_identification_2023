@@ -1,0 +1,156 @@
+"
+Configuration file
+",480,640,0.005,5,0.2,11,1,25,0.2,24,32,12,16,0.001,region_labelling_accumulation,12,16,40,20.0,1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/250Hz/6mm/verylow_3m.aedat4,Mon 10 Oct,0,0,318.3453469276428,targets_tracking_assigning,isInOrientedWindow,322984.8704689351,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,2,100,0.2,24,32,10,10,0.001,region_labelling_almost_touching_neighbours,12,16,40,20.0,0.1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/indoor/500Hz/16mm/10m_static.aedat4,Wed 12 Oct,0,0,19.522495985031128,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,2,100,0.2,24,32,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/indoor/500Hz/16mm/10m_static.aedat4,Wed 12 Oct,0,0,19.0733540058136,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,2,100,0.2,24,32,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/indoor/500Hz/16mm/10m_static.aedat4,Wed 12 Oct,0,0,21.303511381149292,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,40,0.2,9,12,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/verylow_subm.aedat4,Wed 12 Oct,0,0,70.88050174713135,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,40,0.2,15,20,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/verylow_subm.aedat4,Wed 12 Oct,0,0,62.612908124923706,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,3,40,0.2,15,20,10,10,0.001,region_labelling_almost_touching_neighbours,12,16,40,20.0,0.1,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/verylow_subm.aedat4,Wed 12 Oct,0,0,1123.1277689933777,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,5,40,0.2,15,20,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/verylow_subm.aedat4,Wed 12 Oct,0,0,341.53644347190857,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,5,40,0.5,15,20,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/indoor/500Hz/16mm/10m_static.aedat4,Wed 12 Oct,0,0,43.953221559524536,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,5,40,0.5,15,20,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/indoor/500Hz/16mm/shorter_10m_static.aedat4,Wed 12 Oct,0,0,2.2005982398986816,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,2,40,0.5,15,20,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/indoor/500Hz/16mm/shorter_10m_static.aedat4,Wed 12 Oct,0,0,2.2592036724090576,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,5,40,0.5,15,20,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,48.327778577804565,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,5,40,0.2,15,20,10,10,0.001,region_labelling_almost_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,137.38395190238953,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,5,40,0.2,15,20,10,10,0.001,region_labelling_almost_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,186.9480254650116,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,1000,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,4.452999999999999,1,11.663285970687866,targets_tracking_assigning,isInOrientedWindow,0.0,4
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,100000,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,8.76,1,15.240183115005493,targets_tracking_assigning,isInOrientedWindow,0.0,11
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,100000,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,8.76,1,17.567373275756836,targets_tracking_assigning,isInOrientedWindow,0.0,11
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,100000,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,18.30271315574646,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,100000,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,15.600391387939453,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,100,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,9.223209381103516,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,1000,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,10.841350317001343,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,10000,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,16.022912979125977,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,100,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,7.829699277877808,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,2000,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,14.91788125038147,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,1500,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,16.47306489944458,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,1500,0.2,6,8,10,10,0.001,region_labelling_grid_split,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,14.828311443328857,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,1500,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,55.465253829956055,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,1500,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,51.63546323776245,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,1500,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,47.63744521141052,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,6000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,12.645,1,62.937121868133545,targets_tracking_assigning,isInOrientedWindow,0.0,21
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,12.645,1,62.50153827667236,targets_tracking_assigning,isInOrientedWindow,0.0,21
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,2000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,45.38981008529663,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,2500,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,49.01082992553711,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,2750,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,52.16557168960571,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,12.645,1,61.14547538757324,targets_tracking_assigning,isInOrientedWindow,0.0,21
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,3000,0.2,6,8,10,10,0.001,region_labelling_almost_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,192.13291192054749,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,3000,0.1,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,56.46039938926697,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,3000,0.4,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,54.68117117881775,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,3000,0.4,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,0,0,59.491039514541626,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,0.0005,500,0.002,11,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Wed 12 Oct,12.645,1,58.30076360702515,targets_tracking_assigning,isInOrientedWindow,0.0,21
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,20.0,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Thu 13 Oct,12.645,1,90.89657735824585,targets_tracking_assigning,isInOrientedWindow,0.0,21
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Thu 13 Oct,26.253,1,92.97345018386841,targets_tracking_assigning,isInOrientedWindow,0.0,42
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 18 Oct,0,0,28.959463357925415,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Mon 24 Oct,0,0,21.086729288101196,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,500,0.002,11,0.001,100,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 25 Oct,0,0,15.457350254058838,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,500,0.002,11,0.001,5,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 25 Oct,0,0,44.59811592102051,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 25 Oct,0,0,19.76632595062256,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 25 Oct,26.253,1,94.87426495552063,targets_tracking_assigning,isInOrientedWindow,0.0,42
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 25 Oct,0,0,96.41545486450195,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 25 Oct,63.759,1,102.1518452167511,targets_tracking_assigning,isInOrientedWindow,0.0,97
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 25 Oct,0,0,92.79819512367249,targets_tracking_assigning,isInOrientedWindow,0.0,0
+"
+Configuration file
+",480,640,500,0.002,11,0.001,10,3000,0.2,6,8,10,10,0.001,region_labelling_touching_neighbours,12,16,40,40,0.022,0.5235987755982988,1.2,1,isInOrientedWindow,targets_tracking_assigning,1,1,100,recordings/outdoor/500Hz/16mm/shorter_subm.aedat4,Tue 25 Oct,36.400999999999996,1,113.68535780906677,targets_tracking_assigning,isInOrientedWindow,0.0,55

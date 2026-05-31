@@ -1,0 +1,15 @@
+artifact_uri: file:///u/ysc/event_flow/mlruns/43/a2bb926ddecc4c76bf0ceb4bb8c4d915/artifacts
+end_time: 1674404526768
+entry_point_name: ''
+experiment_id: '43'
+lifecycle_stage: active
+run_id: a2bb926ddecc4c76bf0ceb4bb8c4d915
+run_name: peaceful-fowl-58
+run_uuid: a2bb926ddecc4c76bf0ceb4bb8c4d915
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1674343362916
+status: 3
+tags: []
+user_id: ysc
